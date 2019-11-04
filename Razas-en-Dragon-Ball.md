@@ -57,7 +57,10 @@ Los terrícolas (地球人Kan, Chikyū-jinHep Jap) son los habitantes y oriundos
 
 * ...
 
+[Para saber mas sobre las razas](https://dragonball.fandom.com/es/wiki/Categor%C3%ADa:Razas_de_Dragon_Ball)
+
 ***
-Transformaciones de los saiyans: [Link](https://github.com/Tamoth/Github_MarcCabanas_2C/wiki/Transformaciones-de-los-saiyans)
+
+[Transformaciones de los saiyans](https://github.com/Tamoth/Github_MarcCabanas_2C/wiki/Transformaciones-de-los-saiyans)
 
 ***
