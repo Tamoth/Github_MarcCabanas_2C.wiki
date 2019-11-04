@@ -4,7 +4,7 @@
 
 
 
-Transformaciones de los saiyans: [Link](https://www.hobbyconsolas.com/reportajes/dragon-ball-todas-transformaciones-saiyans-169334)
+Transformaciones de los saiyans: [Link](https://github.com/Tamoth/Github_MarcCabanas_2C/wiki/_new)
 
 # Transformaciones de los saiyans!
 ## aaaaaaaaaaa
