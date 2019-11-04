@@ -49,7 +49,7 @@ Los Dragones Divinos son una especie o raza de entidades divinas inspirados en l
 ***
 * Terricolas
 
-Los terrícolas (地球人Kan, Chikyū-jinHep Jap) son los habitantes y oriundos del planeta Tierra. Aquellos terrícolas de apariencia humana son denominados terrícola tipo humano mientras que los de apariencia monstruosa o animal antropomorfo son denominados terrícolas tipo animal y terrícolas tipo monstruo respectivamente.
+Los terrícolas son los habitantes y oriundos del planeta Tierra. Aquellos terrícolas de apariencia humana son denominados terrícola tipo humano mientras que los de apariencia monstruosa o animal antropomorfo son denominados terrícolas tipo animal y terrícolas tipo monstruo respectivamente.
 
 ![](https://vignette.wikia.nocookie.net/dragonball/images/5/5a/Humanos_%282008%29.png/revision/latest/scale-to-width-down/350?cb=20130930032915&path-prefix=es)
 
