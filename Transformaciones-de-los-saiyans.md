@@ -15,8 +15,6 @@ Ultra instinct | ![Just in case](https://giffiles.alphacoders.com/208/208553.gif
 
 Si quieres mas información click aquí: [Link](https://www.hobbyconsolas.com/reportajes/dragon-ball-todas-transformaciones-saiyans-169334)
 
-Volver: [Link](https://github.com/Tamoth/Github_MarcCabanas_2C/wiki/Razas-de-Dragon-Ball)
+Volver: [Link](https://github.com/Tamoth/Github_MarcCabanas_2C/wiki/Razas-en-Dragon-Ball)
 
-
-[Home](Home)
 
