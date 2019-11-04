@@ -64,3 +64,5 @@ Los terr√≠colas son los habitantes y oriundos del planeta Tierra. Aquellos terr√
 [Transformaciones de los saiyans](https://github.com/Tamoth/Github_MarcCabanas_2C/wiki/Transformaciones-de-los-saiyans)
 
 ***
+
+
