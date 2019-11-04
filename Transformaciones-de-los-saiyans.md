@@ -18,5 +18,5 @@ Si quieres mas información click aquí: [Link](https://www.hobbyconsolas.com/re
 Volver: [Link](https://github.com/Tamoth/Github_MarcCabanas_2C/wiki/Razas-de-Dragon-Ball)
 
 
-
+[Home](Home)
 
